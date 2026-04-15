@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rouge: #C8102E;
+  --noir: #1A1A1A;
+  --blanc: #FFFFFF;
+  --gris-clair: #F5F5F5;
+  --gris-moyen: #888888;
+  --or-belge: #F5A623;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--noir);
+  background: var(--blanc);
+  font-family: var(--font-source), "Source Sans 3", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-oswald), "Oswald", sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Drapeau belge décoratif */
+.belgian-flag {
+  display: inline-block;
+  width: 24px;
+  height: 16px;
+  background: linear-gradient(
+    to right,
+    #000 0%,
+    #000 33.33%,
+    #FDDA24 33.33%,
+    #FDDA24 66.66%,
+    #EF3340 66.66%,
+    #EF3340 100%
+  );
+  border-radius: 2px;
+  vertical-align: middle;
+}
+
+/* Texture toiture en fallback dégradé pour le hero */
+.roof-texture {
+  background-image:
+    linear-gradient(135deg, rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
+    url("https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=2000&q=80");
+  background-size: cover;
+  background-position: center;
+}

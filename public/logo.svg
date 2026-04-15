@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Placeholder logo — à remplacer par logo.png du client -->
+  <rect width="200" height="200" rx="16" fill="#1A1A1A"/>
+  <path d="M40 130 L100 60 L160 130 Z" fill="#C8102E"/>
+  <rect x="85" y="110" width="30" height="30" fill="#1A1A1A"/>
+  <text x="100" y="175" text-anchor="middle" font-family="Oswald, Arial" font-size="20" font-weight="700" fill="#FFFFFF" letter-spacing="2">VERMEECH</text>
+</svg>
